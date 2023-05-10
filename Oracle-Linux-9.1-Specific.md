@@ -14,5 +14,10 @@ Other Spacewalk packages that are installed (but not used anymore by Uyuni):
 * rhnlib
 * rhnsd
 
-Instead of enabling the repo CRB, use `dnf -y config-manager --set-enabled ol9_codeready_builder` instead.
-also use `dnf --best install patterns-uyuni_server $NEWPACKAGES` as it will update the already existing packages above.
+Instead of enabling the repo CRB, use
+`dnf -y config-manager --set-enabled ol9_codeready_builder`
+instead.
+
+also use 
+`dnf -y --best install patterns-uyuni_server $NEWPACKAGES`
+as it will update the already existing packages above.
