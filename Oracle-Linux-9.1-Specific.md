@@ -26,3 +26,8 @@ dnf -y update --nobest # to update python3-rhnlib
 dnf -y install patterns-uyuni_server $NEWPACKAGES
 ```
 as it will update the already existing packages above.
+
+Other fixes:
+```
+chown 660 /var/lib/cobbler/web.ss
+```
