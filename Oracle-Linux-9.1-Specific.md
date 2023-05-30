@@ -29,6 +29,6 @@ as it will update the already existing packages above.
 
 Other fixes:
 ```
-chown 660 /var/lib/cobbler/web.ss
+chmod 660 /var/lib/cobbler/web.ss
 ln -s /usr/share/java/glassfish-activation.jar /usr/share/spacewalk/taskomatic/glassfish-activation.jar
 ```
