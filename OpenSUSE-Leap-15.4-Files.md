@@ -1584,3 +1584,19 @@ zypper-lifecycle-plugin.noarch                        0.6.1601367426.843fe7a-1.6
 zypper-log.noarch                                     1.14.59-150400.3.12.2                         @System
 zypper-needs-restarting.noarch                        1.14.59-150400.3.12.2                         @System
 ```
+
+
+# /etc/group (selection)
+```
+mail:!:481:postfix
+postfix:x:51:
+maildrop:x:59:postfix
+bin:x:1:daemon
+www:x:473:wwwrun,tomcat
+wwwrun:!:472:
+tftp:x:471:tftp
+postgres:!:470:
+salt:x:469:
+tomcat:x:468:
+susemanager:x:467:salt,tomcat,wwwrun
+```
